@@ -28,6 +28,18 @@ public class Character {
         this.created = created;
     }
 
+    public Character(String name, String status, String species, String type, String gender, String originName, String locationName, String created) {
+        this.id = 0;
+        this.name = name;
+        this.status = status;
+        this.species = species;
+        this.type = type;
+        this.gender = gender;
+        this.originName = originName;
+        this.locationName = locationName;
+        this.created = created;
+    }
+
     public int getId() {
         return id;
     }
